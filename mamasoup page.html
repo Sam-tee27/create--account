@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mamasoup</title>
+	<link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <style>
+        
+         .hero {
+
+      text-align: center;
+
+      padding: 30px 50px;
+    
+
+      background: whitesmoke;
+
+      color: #fff;
+
+      border-radius: 0 0 30px 30px;
+      
+      }
+      
+
+        
+        
+        body {
+  background-color: ;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  
+}
+.color1{
+            color: black;
+
+        }
+
+        .color2{
+            color: purple;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            
+             
+            
+        }
+a{
+  color: black;
+  font-weight: bold;
+  margin: 10px;
+  border-radius:3px;
+  padding: 5px;
+  cursor: pointer;
+  
+}
+  nav a {
+      text-align: center;
+      color:purple;
+     
+      margin:3px;
+
+      text-decoration: none;
+
+      font-weight: small;
+
+      transition: color 0.3s;
+
+    }
+
+    nav a:hover {
+
+      color: black;
+
+    
+}
+
+.head-bar{
+    
+    text-align: center;
+}
+
+
+.fa {
+    color: purple;
+    font: larger;
+}
+
+
+main {
+  display: list-item;
+  flex-direction: column;
+  align-items: center;
+  padding: 2em;
+  text-align: center;
+  border-radius: 10px;
+}
+
+section {
+  width:none;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  text-align: left;
+  
+  }
+
+h1, h2 {
+  color:purple;
+  margin-top: 0PX;
+  }
+h3{
+	font-family: Arial, Helvetica, sans-serif;
+  text-align: justify;
+  }
+
+p{
+  font-family: serif;
+  
+   
+  }
+  .p{
+    font-family:serif;
+    color: black;
+
+  }
+
+.hamburger-menu{
+        position: relative;
+        
+       }
+       
+       .hamburger-icon span{
+        display: block;
+        width: 20px;
+        height: 2px;
+        background-color:purple;
+        margin-bottom: 5px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        
+       }
+
+       .hamburger-icon{
+        width: 20px;
+        height: 20px;
+        padding: 10px;
+        flex-direction: column;
+        border-radius: 3px;
+        background-color: white;
+       }
+
+       .hamburger-icon.active span:nth-child(1){
+        transform: rotate(-45deg) translate(-5px, 6px);
+       }
+
+       .hamburger-icon.active span:nth-child(2){
+        opacity: 0;
+       }
+
+       
+       .hamburger-icon.active span:nth-child(3){
+        transform: rotate(45deg) translate(-5px, -6px);
+       }
+
+       .menu-content{
+        display: none;
+        position: absolute;
+        top: 50px;
+        left: 50px;
+        background-color: white;
+        padding: 40px;
+        border: 2px ;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:small  ;
+        border-radius: 5px;
+       }
+
+         
+       .menu-content.show{
+        display: block;
+       }
+
+       .menu-content ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+       }
+
+       .menu-content li{
+        margin-bottom: 20px;
+       }
+
+        .menu-content li a:hover  {
+        color: whitesmoke;
+        background-color:black;
+        padding: 3px;
+        border-radius: 5px;
+
+       }
+       .menu-content a{
+        color: black;
+       }
+       
+   .search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.search-bar input {
+  border: none;
+  padding: 10px;
+  width: 80%;
+  border-radius: 5px;
+}
+
+.search-bar button {
+  border: none;
+  background-color: purple;
+  cursor: pointer;
+}
+
+.search-bar button i {
+  font-size: 18px;
+  color: white;
+}
+
+    .search-results p{
+        font-size: 16px;
+        color: black;
+        font-family: serif;
+        
+       }
+
+       .image-button{
+        position: relative;
+        background: none;
+        height: 50%;
+        color:green;
+        
+       }
+
+       .image-button:hover{
+      background-color: green;
+   
+   .deals-rating {
+  display: flex;
+  align-items: center;
+}
+
+.deals-rating span {
+  margin-right: 5px;
+}
+
+.deals-rating .fa-star {
+  color: #FFD700; /* Gold color for filled stars */
+}
+
+.deals-rating .fa-star-line, .deals-rating .fa-star-o {
+  color: #ccc; /* Gray color for empty stars */
+}
+
+      
+      
+       }
+       img{
+        width: 320px;
+        height: 200px;
+        border-radius:5px;
+       }
+       
+      
+      
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product {
+  display: grid;
+  
+  margin:20px;
+  padding:20px;
+  border: 1px solid purple;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: calc(25% - 40px);
+  background-color: #f9f9f9;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.product h2 {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.product p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.add-to-cart, .delete-from-cart {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.add-to-cart:hover, .delete-from-cart:hover {
+  background-color: #3e8e41;
+}
+
+.delete-from-cart {
+  background-color: black;
+}
+
+.delete-from-cart:hover {
+  background-color: #e91e63;
+}
+
+
+
+@media (max-width: 768px) {
+  .product {
+    width: calc(50% - 40px);
+  }
+}
+
+@media (max-width: 480px) {
+  .product {
+    width: 100%;
+  }
+}
+
+
+/* Cart container styles */
+.cart {
+  border: 2px solid #ddd;
+  padding: 20px;
+  margin: 20px;
+  width: 250px;
+  color: green;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#cart h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+#cart-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: serif;
+}
+
+#cart-list li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+#cart-list li:last-child {
+  border-bottom: none;
+}
+
+/* Reset cart button styles*/
+
+.reset-cart-btn{
+  background-color:red;
+  color: #fff;
+  padding: 10px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer
+}
+
+.reset-cart-btn:hover {
+  background-color: darkred;
+}
+
+
+/* order now button style */
+button{
+  background-color: purple;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer
+}
+ 
+button:hover{
+  background-color: palevioletred;
+}
+
+select{
+  font-family: serif;
+  background-color: plum;
+  color: black;
+}
+
+label{
+  font-family: serif;
+}
+
+.product-slider {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 200px; /* adjust the height to fit your needs */
+}
+
+.product-slide {
+  position: absolute;
+  width: 300%;
+  height: 50%;
+  display: none;
+}
+
+.product-slide.active {
+  display: block;
+}
+
+.product-slider .prev, .product-slider .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.product-slider .prev {
+  left: 10px;
+}
+
+.product-slider .next {
+  right: 10px;
+}
+
+footer {
+
+      background: purple;
+
+      color: #fff;
+
+      text-align: center;
+
+      padding: 20px;
+
+      margin-top: 40px;
+
+    }
+
+      .cards {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+      margin-top: 40px;
+
+    }
+
+    .card {
+
+      background: plum;
+
+      padding: 20px;
+
+      border-radius: 12px;
+
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s;
+
+    }
+
+    .card:hover {
+
+      transform: translateY(-10px);
+
+    }
+
+    .card h3 {
+
+      margin-bottom: 10px;
+
+      color: purple;
+    }
+    
+    
+  
+  
+ .fa-shopping-cart{
+     color: black;
+     padding:20px,10px;
+     font-size:30px;
+     position:relative;
+     top:-10px
+ }
+ 
+ .profile-container {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+}
+
+#profile-photo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+#profile-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.dropdown-menu {
+  position: relative;
+  display: inline-block;
+  
+}
+
+.dropdown-button {
+  background-color: purple;
+  color: #fff;
+  font-weight:bold;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input{
+    border-radius:3px;
+    width: 100px;
+}
+ label{
+     color: black;
+ }
+.dropdown-content {
+  display: none;
+  position: relative;
+  background-color: #f9f9f9;
+  min-width: 100px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+  padding: 10px;
+  border-radius:10px;
+}
+
+.dropdown-menu:hover .dropdown-content {
+  display: block;
+}
+
+
+
+       </style>
+    
+    
+
+            
+    <section class ="hero">
+<nav>
+      <div class="hamburger-menu">
+                <div class="hamburger-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+            </div>
+        </div>
+
+        
+        <div class="menu-content" >
+            <ul>
+                  
+
+    <li>  <a href="#home">Home</a></li>
+
+    <li>  <a href="#menu">Menu</a></li>
+
+    <li>  <a href="#services">Services</a></li>
+
+    <li>  <a href="#contact us">Contact Us</a></li>
+    <li>  <a href="#logout?">Logout?</a></li>
+
+    
+              
+            </div>
+            </nav>
+            
+            
+  <!-- Profile container at the right corner -->
+<div class="profile-container">
+  <img id="profile-photo" src="" alt="Profile Picture">
+  <span id="profile-name"></span>
+  <!-- Dropdown menu for uploading profile photo -->
+  <div class="dropdown-menu">
+    <button class="dropdown-button">Update Profile</button><br><br>
+    <div class="dropdown-content">
+      <form id="profile-form">
+        <label for="profile-name-input">Profile Name:</label>
+        <input type="text" id="profile-name-input" name="name" placeholder="Enter your profile name"><br><br>
+        <label for="profile-picture-input">Profile Picture:</label>
+        <input type="file" id="profile-picture-input" name="picture" accept="image/*"><br><br>
+        <button type="submit">Update Profile</button>
+      </form>
+    </div>
+  </div>
+</div>
+    
+		<h1 >
+            <span class="color1">Mama</span>
+            <span class="color2">Soup</span>
+        </h1>
+        
+
+    <p class="p">...Delicious food, excellent service.</p>
+
+
+     
+           <div class="search-bar">
+  <input type="text" placeholder="Search...">
+  <button type="submit"><i class="fas fa-search"></i></button>
+</div>
+
+            <div class="search-results"></div><br><br>
+
+
+      <nav>
+      
+          
+    <i class="fa fa-home"></i>
+      <a href="#home">Home</a>
+      
+     <i class="fa fa-utensils"></i>
+      <a href="#menu">Menu</a>
+
+     <i class="fa fa-concierge-bell"></i>
+      <a href="#services">Services</a>
+
+      <i class="fa fa-envelope"></i>
+      <a href="#contact us">Contact Us</a>
+
+    </nav>
+   
+          </section>
+    
+
+	<main>
+    <section class="home" id="home">
+      <h2>Home</h2>
+      <h3>Gallery with price:</h3>
+      
+      <div class="product-container">
+        <div class="product-slider">
+            
+          <div class="product-slide">
+      <button class="image-button">
+        <img src="https://tremhost.com/blog/wp-content/uploads/2025/04/Top-5-Nigerian-Soups-for-Weight-Loss-Healthy-Recipes.jpg">
+    <br><br>
+   <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+   
+        
+    <span>#2,000</span>
+    </button>
+    </div>
+    
+    
+     <div class="product-slide">
+      <button class="image-button">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhSqvpxD6PdcsJG7J5_38J6YeKFRfpGDUz2zcNU5SDE3WTyJ5RRGFqdMBO&s=10">
+    <br><br>
+    
+    <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+    <span>#2,000</span>
+    </button>
+    </div>
+      
+            <div class="product-slide">
+      <button class="image-button">
+               
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREkVYLcq-EFbNtQ2-Sid6v3XzNFVQxF7o2gHZJ-CCcKRtVytY7eqJg0acA0w&s">
+    <br><br>
+    
+    <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+    <span>#3,000</span>
+    </button>
+    </div>
+
+      <div class="product-slide">
+      <button class="image-button">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2WGhK5swf4N_Rxb-zgCRY7ySzK70MPri12CskdsaAi3JmX25OOz-9VmljW0&s"><br><br>
+	
+	<div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+  <span>#3,500</span>
+  </button>
+</div>
+
+
+    <div class="product-slide">
+      <button class="image-button">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGKRo9LwtLdSh9Mn-J1v9Xp3-7L4Ofg0h0uJKum4t0QErFXJVQAsN7HHQfGg&s"><br>
+  <br>
+  
+  <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+  <span>#2,500</span>
+  </button>
+  </div>
+
+  
+      <div class="product-slide">
+      <button class="image-button">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUh0bK_b5OlxJOl7iuCz4ChlRJPYex5SReCPsjMawJHmwU7TtJpZTFd4eN4d8&s"><br>
+ <br>
+ <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+ 
+  <span>#1,500</span>
+  </button>
+</div>
+
+
+  <div class="product-slide">
+      <button class="image-button">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiU8Prq3NtWLpRD1QSHItlmvp8OcoZmCoYRDijUSUP-QLmHJrxL_AZLcqHEw&s"><br>
+  <br>
+  
+  <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+        <span>#1,500</span>
+        </button>
+        </div>
+
+  
+    <div class="product-slide">
+    <button class="image-button">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCf38bU3oX5Y7XriA1Wmmp_9aGISnKg6rms2S6AUMDYK9DOwcK_mFjE03uPg&s"><br>
+  <br>
+  
+  <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+  <span>#3,000</span>
+  </button>
+  </div>
+
+
+  <div class="product-slide">
+    <button class="image-button">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAHQxWuM76BiM7XnSUOdM2pD9CicX0O-PMSlPzKxfXdbMW8ZGwMPOocTfbgqI&s"><br>
+  <br>
+  
+  <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+  <span>#500</span>
+  </button>
+  </div>
+
+
+
+  <div class="product-slide">
+    <button class="image-button">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0IsUfDb2AUan53mmvIWHCuScUVbS1zh9etbXiEhzymHPtuRxfCT6KQ8GV9jI&s"><br>
+  <br>
+  
+  <div class="deals-rating">
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star"></i></span>
+  <span><i class="fa fa-star-o"></i></span>
+</div>
+
+  <span>#700</span>
+  </button>
+  <div>
+  </div><br>
+</section>
+ 
+    <section id="services">
+
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h3>Online order</h3>
+
+        <p>24hrs ordering of foods nationwide.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Home Delivery</h3>
+
+        <p><li>Food items (e.g meals, snacks,soup)</li><br>
+          <li>Beverages(e.g water,juice,softdrinks)</li>
+
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Event and Party</h3>
+        <p>we have quality and trained experience cook and event planner that will deliver</p>
+
+        <p></p>
+
+      </div>
+</div>
+</section>
+
+
+    <section id="menu">
+    <h2>Menu</h2>
+
+    <h3>FOODS</h3>
+<p><strong>Description:</strong> Jollof rice and chicken, Amala with ewedu , amala with efo riro, Semo with egusi,Iyan with egusi. e.t.c</p>
+
+
+
+<p>please select your food option below</p>
+  <select id="my select">
+  <option value="jollof rice">Jollof rice</option>
+  <option value="Amala and bula">Amala and Abula</option>
+  <option value="Iyan and Egusi">Iyan and Egusisoup</option>
+  <option value="fufu and Ogbono"> Fufu and Ogbono</option>
+  </select><br><br>
+
+  <input type="checkbox" id="Jollof rice">
+  <label for="jollof rice">Jollof rice: #3,000</label><br>
+
+  <input type="checkbox" id="Jollof rice with chicken">
+  <label for="jollof rice">Jollof rice with chicken: #3,500</label><br>
+
+  <input type="checkbox" id="Amala and ewedu">
+  <label for="amala and ewedu">Amala and Ewedu: #3,500</label><br>
+  <input type="checkbox" id="Amala and efo riro">
+  <label for="amala and efo riro">Amala and Efo riro:#2,500</label><br><br>
+  
+      
+    <h3>DRINKS</h3>
+        <p><strong>Description:</strong>Various types of red wine and chill soft drink. e.t.c</p>
+    <select name="MY select" id=" my select">
+      <option value="wine">Wine</option>
+      <option value="soft drink">Soft drinks</option>
+      <option value="ice cream">Ice-cream</option>
+    </select><br><br>
+      
+    <input type="checkbox" id="Wine">
+    <label for="wine">Red Wine:#3000</label><br>
+
+    <input type="checkbox" id="soft drinks">
+    <label for="soft drinks">Soft drinks: #700</label><br>
+
+    <input type="checkbox" id="ice-cream">
+    <label for="ice-cream">Ice-cream: #1,000</label><br><br>
+
+
+    <!--Product container-->
+    <div class="product-container">
+    <div class="product">
+      <h2>Jollof rice</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREkVYLcq-EFbNtQ2-Sid6v3XzNFVQxF7o2gHZJ-CCcKRtVytY7eqJg0acA0w&s">
+      <p>delicous and taste jollof rice </p>
+      <p>Price: #3,000</p>
+
+    <button class="add-to-cart" data-id="1" data-name="Jollof rice"  data-price="3000">Add to cart</button><br><br>
+
+    <button class="delete-from-cart" data-name="Jollof rice">Delete cart</button>
+    
+      </div>
+    
+   
+    <div class="product">
+      <h2>Fried rice</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2WGhK5swf4N_Rxb-zgCRY7ySzK70MPri12CskdsaAi3JmX25OOz-9VmljW0&s">
+      <p>delicous and good tasty fried rice </p>
+      <p>Price: #3,500</p>
+    <button class="add-to-cart" data-id="1" data-name="Fried rice"  data-price="3500">Add to cart</button><br><br>
+      
+      <button class="delete-from-cart" data-name="Fried rice">Delete cart</button>
+    
+      
+  </div>
+    
+    
+
+    <div class="product">
+      <h2>Amala and ewedu</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGKRo9LwtLdSh9Mn-J1v9Xp3-7L4Ofg0h0uJKum4t0QErFXJVQAsN7HHQfGg&s">
+      <p>delicous black amala with ewedu soup </p>
+      <p>Price: #3,000</p>
+    <button class="add-to-cart"  data-name="Amala and ewedu"  data-price="3500">Add to cart</button><br><br>
+
+    <button class="delete-from-cart" data-name="Amala and ewedu">Delete cart</button>
+       
+  </div>
+
+    <div class="product">
+      <h2>Energy drink</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0IsUfDb2AUan53mmvIWHCuScUVbS1zh9etbXiEhzymHPtuRxfCT6KQ8GV9jI&s">
+      <p>A very chill energy drink </p>
+      <p>Price: #700</p>
+    <button class="add-to-cart"  data-name="Energy drink"  data-price="700">Add to cart</button><br><br>
+
+    <button class="delete-from-cart" data-name="Energy drink">Delete cart</button>
+       </div>
+     </div>
+    <!-- Add more products here-->
+  
+
+    <!--cart container-->
+    <div class="cart">
+      <h2>Cart</h2>
+      <i class="fa fa-shopping-cart"></i>
+      <ul id="cart-list"></ul>
+      <p ><strong> Total:#</strong><span id="total-price">0</span></p>
+    
+      <button class="reset-cart-btn"  onclick="confirmResetCart()">Reset Cart</button>
+  </div>
+        <button class="order-now-btn">Order Now</button>
+      </section>
+
+
+
+<section id="about">
+
+    <h2>About Us</h2>
+
+    <p>We are passionate about delivering delicius Foods, and drinks reviews to keep you healthy and sound.</p>
+
+</section>
+
+<section id="contact us">
+<h2>Contact Us</h2>
+<p>Address: 58,Irewole Street, bodija ibadan.
+<p>Phone Number: +234-8144594732</p>
+<p>Email: <a href="mamasoup.com">mama-soup@gmail.com</a>
+<p>Facebook:<a href="mamasouo">MamaSoup</a> 
+</section>
+
+<section id="logout?">
+      <h2>Logout?</h2>
+      <button id="logout-btn" class="btn btn-primary">Logout</button><br><br>
+        
+    
+    </section>
+</main>
+    <footer>   
+            <nav>
+
+      <a href="#home">Home</a>
+
+      <a href="#menu">Menu</a>
+
+      <a href="#services">Services</a>
+
+      <a href="#contact us">Contact Us</a>
+
+    </nav>
+             
+        <p>&copy; 2025 MamaSoup. All Rights Reserved.</p>
+        </footer>
+            
+<script>
+        let CartQuantity = 0;
+
+            // Get the hamburger icon element
+            const hamburgerIcon = document.querySelector('.hamburger-icon');
+            const menucontent = document.querySelector('.menu-content');
+                if(hamburgerIcon && menucontent){
+            // Add event Listener to toggle menu
+                hamburgerIcon.addEventListener('click',() =>{
+                    // Toggle menu visibility or add functionality as needed
+                    hamburgerIcon.classList.toggle('active');
+                
+                    menucontent.classList.toggle('show');
+                });
+            } else{
+                console.error('Hamburger icon or menu is not found');
+            
+            }
+            
+            
+        const profileForm = document.getElementById('profile-form');
+const profilePhoto = document.getElementById('profile-photo');
+const profileName = document.getElementById('profile-name');
+
+profileForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const formData = new FormData(profileForm);
+  // Send the form data to the server
+  fetch('/update-profile', {
+    method: 'POST',
+    body: formData
+  })
+  .then((response) => response.json())
+  .then((data) => {
+    // Update the profile info and picture display
+    profileName.textContent = data.name;
+    profilePhoto.src = data.picture;
+  })
+  .catch((error) => console.error(error));
+});
+
+document.getElementById('profile-picture-input').addEventListener('change', (e) => {
+  const file = e.target.files[0];
+  const reader = new FileReader();
+  reader.onload = () => {
+    profilePhoto.src = reader.result;
+    }
+  reader.readAsDataURL(file);
+});
+
+
+
+
+const searchInput = document.querySelector('.search-bar input');
+const searchButton = document.querySelector('.search-bar button');
+const searchResults = document.querySelector('.search-results');
+
+const data = [
+  { title: 'Foods', description: 'Jollof rice with beef ', price: '#3,000' },
+  { title: 'Foods', description: 'Jollof rice with chicken', price: '#3,500' },
+  { title: 'Foods', description: 'Fried rice with chicken', price: '#3,500' },
+  { title: 'Foods', description: 'Amala with ewedu', price: '#2,500' },
+  { title: 'Foods', description: 'Amala and efo riro', price: '#2,500' },
+  { title: 'Drinks', description: 'Various types of red wine and chill soft drink. e.t.c' },
+  { title: 'Drinks', description: 'Red wine', price: '#3,000' },
+  { title: 'Drinks', description: 'Soft drinks', price: '#700' },
+  { title: 'Drinks', description: 'Ice-cream', price: '#1,500' },
+];
+
+searchButton.addEventListener('click', () => {
+  const searchTerm = searchInput.value ? searchInput.value.toLowerCase() : '';
+  const results = data.filter(item => {
+    return (
+      (item.title && item.title.toString().toLowerCase().includes(searchTerm)) ||
+      (item.description && item.description.toString().toLowerCase().includes(searchTerm)) ||
+      (item.price && item.price.toString().toLowerCase().includes(searchTerm))
+    );
+  });
+  console.log(`Results:`, results);
+  searchResults.innerHTML = '';
+  results.forEach(result => {
+    const resultHTML = `
+      <h4>${result.title}</h4>
+      <p>${result.description}</p>
+      <p>${result.price}</p>
+    `;
+    searchResults.innerHTML += resultHTML;
+  });
+});
+    
+    
+    const slides = document.querySelectorAll('.product-slide');
+let currentSlide = 0;
+
+function showSlide(n) {
+  slides.forEach((slide) => {
+    slide.classList.remove('active');
+  });
+  slides[n].classList.add('active');
+}
+
+function nextSlide() {
+  currentSlide = (currentSlide + 1) % slides.length;
+  showSlide(currentSlide);
+}
+
+function prevSlide() {
+  currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+  showSlide(currentSlide);
+}
+
+showSlide(currentSlide);
+
+// Add event listeners for next and previous buttons
+const nextButton = document.createElement('div');
+nextButton.classList.add('next');
+nextButton.innerHTML = '›';
+document.querySelector('.product-slider').appendChild(nextButton);
+
+const prevButton = document.createElement('div');
+prevButton.classList.add('prev');
+prevButton.innerHTML = '‹';
+document.querySelector('.product-slider').appendChild(prevButton);
+
+nextButton.addEventListener('click', nextSlide);
+prevButton.addEventListener('click', prevSlide);
+
+// Auto-slide every 5 seconds
+setInterval(nextSlide, 5000);
+      
+        document.getElementById("logout-btn").addEventListener("click",function(){
+          // Remove stotred authentication token
+          localStorage.removeItem("authToken");
+
+          // Redirect to login page
+          window.location.href = "mamasoup login.html"
+        });
+
+
+
+
+
+  // initialize the cart array and total price
+  let cart= [];
+  let totalPrice = 0;
+
+  //Function to Update cart list
+  function updateCart(){
+    const cartList = document.getElementById('cart-list');
+const totalPriceElement = document.getElementById('total-price') 
+
+let cartListHTML='';
+  cart.forEach((product , index) => {
+    
+    cartListHTML += `<li>${index + 1}. ${product.name} - price: #${product.price. toFixed(2)}</li>`;
+  
+  });
+  cartList.innerHTML=cartListHTML;
+//Always recalculate total price
+  const totalPrice = cart.reduce((acc, product) => acc + product.price, 0);
+totalPriceElement.textContent = totalPrice.toFixed(2);
+
+}
+    
+
+
+
+
+// Add event listener to add-to-cart buttons
+document.querySelectorAll('.add-to-cart').forEach((button) => {
+  button.addEventListener('click', () => {
+    const productName = button.getAttribute('data-name');
+    const productPrice = parseFloat(button.getAttribute('data-price'));
+
+    cart.push({name: productName, price: productPrice});
+    totalPrice += productPrice;
+
+
+  const cartList = document.getElementById('cart-list');
+  const totalPriceElement = document.getElementById('total-price') ;
+
+  cartList.innerHTML ='';
+  cart.forEach(product =>{
+    const li = document.createElement('li');
+    li.textContent = `${product.name} = #${product.price}`;
+    cartList.appendChild(li);
+    updateCart();
+  });
+
+  
+  });
+});
+
+// Delete from cart functionality
+  document.querySelectorAll('.delete-from-cart').forEach(button =>{
+    button.addEventListener("click", () => {
+      const name = button.getAttribute("data-name");
+      cart =cart. filter(product => product.name !== name);
+      updateCart();
+    });
+  });
+
+
+   
+
+
+
+
+
+
+function confirmResetCart(){
+  if(confirm("Are you sure you want to reset your cart?")){
+    //call reset cart function here
+    resetCart();
+  }
+}
+
+// Reset cart function
+function resetCart() {
+  //Clear cart data structure
+  cart = [];
+  //update cart display
+  updateCart();
+  //save empty cart to local storage
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+}
+
+
+
+
+// Redirect to User information page
+document.querySelector(".order-now-btn").addEventListener("click", function(){
+  window.location.assign("User information page.html") ;
+});
+
+  </script>
+</body>
+
+</html>

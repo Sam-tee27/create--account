@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User information page</title>
+	<link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+	<style>
+		body{
+			background-color: purple;
+		}
+		form{
+			max-width: 300px;
+			margin: 40px auto;
+			padding: 20px;
+			border: 1px solid;
+			border-radius: 10px;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+			background-color: plum;
+		}
+
+		label{
+			display: block;
+			margin-bottom: 10px ;
+			
+			font-weight: bold
+		}
+
+		input{
+			width: 90%;
+			height: 20px;
+			margin-bottom: 20px;
+			padding: 10px;
+			border: 1px solid;
+			border-radius: 5px;
+		}
+
+		button{
+			width: 50%;
+			height: 40px;
+			background-color: purple;
+			color: white;
+			font-weight: bold;
+			padding: 10px;
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+		
+		}
+
+		button:hover{
+			background-color: pink;
+		}
+		
+		footer {
+
+      background: plum;
+
+      color: #fff;
+
+      text-align: center;
+
+      padding: 20px;
+
+      margin-top: 40px;
+
+    }
+    
+	</style>
+	<form id="user-info-form">
+		<h2>Customer Information</h2>
+		<label for="name">Full Name:</label>
+		<i class=" fa fa-user"></i>
+		<input type="text" id="name" placeholder="name" required>
+
+
+		<label for="email">Email:</label>
+		<i class="fa fa-envelope"></i>
+		<input type="text" id="email" placeholder="email" required>
+
+		<label for="address">Address:</label>
+		<i class=" fa fa-map-marker-alt"></i>
+		<input type="text" id="address" placeholder="address" required>
+
+		<label for="phone">Phone Number:</label>
+		<i class="fa fa-phone"></i>
+		<input type="tel" id="phone" placeholder="phone" required>
+		<button id="proceed-to-payment-button">Proceed to Payment</button>
+
+
+	</form>
+</body>
+	   <footer>   
+            <nav>
+
+      <a href="#home">Home</a>
+
+      <a href="#menu">Menu</a>
+
+      <a href="#services">Services</a>
+
+      <a href="#contact us">Contact Us</a>
+
+    </nav>
+             
+        <p>&copy; 2025 MamaSoup. All Rights Reserved.</p>
+        </footer>
+<script>
+		document.getElementById("proceed-to-payment-button").addEventListener("click", function(event){
+			event.preventDefault();
+			const name = document.getElementById("name").value;
+			const email = document.getElementById("email").value;
+			const address = document.getElementById("address").value;
+			const phone = document.getElementById("phone").value;
+
+			// Store usr information in local storage or session storage
+			if (name && email && address && phone){
+			localStorage.setItem("userInfo", JSON.stringify({
+			name: name,
+			email: email,
+			address: address,
+			phone: phone
+		
+		}));
+			
+			// Redirect to payment page
+			window.location.href = "Payment page.html";
+	} else{
+		alert("Please fill out all fields")
+	}
+			
+		});
+</script>
+</html>
